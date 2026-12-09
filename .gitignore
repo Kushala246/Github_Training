@@ -1,0 +1,3 @@
+# Ignores all the files /floders mentioned here
+# which must NOT get tracked by git
+.env
